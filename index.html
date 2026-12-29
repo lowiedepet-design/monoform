@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MONOFORM — minimalistische everyday essentials en digitale producten.">
+  <title>MONOFORM — Less. But Better.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">DROP 001 — DESIGNED FOR EVERYDAY LIFE</div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="MONOFORM home">MONOFORM<span>.</span></a>
+    <nav aria-label="Hoofdnavigatie">
+      <a href="#shop">SHOP</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a>
+    </nav>
+    <button class="cart-button" id="openCart" aria-label="Open winkelmandje">BAG <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">INTRODUCING DROP 001</p>
+        <h1>LESS.<br>BUT BETTER.</h1>
+        <p class="hero-sub">Everyday essentials. Thoughtfully designed.</p>
+        <a class="button button-dark" href="#shop">DISCOVER THE COLLECTION <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-label="Abstract zwart-wit MONOFORM artwork">
+        <div class="art-frame"><div class="art-mark">MF</div><div class="art-caption">FORM / 001<br>EST. 2026</div></div>
+      </div>
+      <div class="hero-index">01 — 06</div>
+    </section>
+
+    <section class="ticker" aria-label="Merkboodschap"><span>SIMPLICITY IS THE STATEMENT</span><span>MONOFORM®</span><span>LESS. BUT BETTER.</span></section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE FIRST COLLECTION</p><h2>DROP 001<span>.</span></h2></div>
+        <p class="section-note">A considered collection of<br>physical & digital essentials.</p>
+      </div>
+      <div class="shop-tools">
+        <div class="filters" role="group" aria-label="Filter producten">
+          <button class="filter active" data-filter="all">ALL</button>
+          <button class="filter" data-filter="physical">PHYSICAL</button>
+          <button class="filter" data-filter="digital">DIGITAL</button>
+        </div>
+        <span class="product-total" id="productTotal">06 PRODUCTS</span>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="manifesto" id="about">
+      <p class="eyebrow">A NOTE FROM MONOFORM</p>
+      <h2>Less noise.<br><em>More meaning.</em></h2>
+      <p>MONOFORM is a concept brand built around useful details, clean design and everyday creativity. No clutter. Just the essentials.</p>
+      <span class="manifesto-sign">MONOFORM® — DROP 001</span>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <div><p class="eyebrow">GET IN TOUCH</p><h2>Have a question<span>?</span></h2></div>
+      <div class="contact-copy"><p>Questions about a product or this collection? Send a message to the store team.</p><a href="mailto:hello@monoform.example">HELLO@MONOFORM.EXAMPLE ↗</a><small>Demo contact address. Replace before publishing.</small></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="wordmark footer-mark" href="#home">MONOFORM<span>.</span></a>
+    <span>LESS. BUT BETTER.</span><span>© 2026 MONOFORM CONCEPT</span>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Winkelmandje" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag<span>.</span></h2></div><button class="icon-button" id="closeCart" aria-label="Sluiten">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom">
+      <div class="subtotal"><span>SUBTOTAL</span><strong id="cartSubtotal">€0,00</strong></div>
+      <p class="cart-note">Demo-winkelmandje. Er worden geen echte betalingen of bestellingen verwerkt.</p>
+      <button class="button button-dark checkout-button" id="checkoutButton">CHECKOUT DEMO <span>↗</span></button>
+      <button class="text-button" id="continueShopping">CONTINUE SHOPPING</button>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="productModal">
+    <div class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modalName">
+      <button class="icon-button modal-close" id="closeModal" aria-label="Sluiten">×</button>
+      <div class="modal-art" id="modalArt"></div>
+      <div class="modal-info"><p class="eyebrow" id="modalType"></p><h2 id="modalName"></h2><strong class="modal-price" id="modalPrice"></strong><p id="modalDescription"></p><button class="button button-dark" id="modalAdd">ADD TO BAG <span>＋</span></button><small id="modalDelivery"></small></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
